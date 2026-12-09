@@ -11,6 +11,8 @@ A specialized ffmpeg plugin for when a general-purpose LLM isn't accurate enough
 
 ## Install
 
+### Claude Code
+
 Inside Claude Code:
 
 ```
@@ -19,6 +21,44 @@ Inside Claude Code:
 ```
 
 The first command registers this repo as a plugin marketplace; the second installs the plugin from it.
+
+### ChatGPT and Codex
+
+```
+codex plugin marketplace add rendi-api/ffmpeg-llm
+codex plugin add ffmpeg-llm@rendi-official
+```
+
+Start a new Codex session to load it. In the ChatGPT desktop app, restart after adding the marketplace and install **ffmpeg-llm** from the Plugins Directory.
+
+### Gemini CLI
+
+```
+gemini extensions install https://github.com/rendi-api/ffmpeg-llm
+```
+
+### GitHub Copilot (CLI and VS Code)
+
+```
+copilot plugin marketplace add rendi-api/ffmpeg-llm
+copilot plugin install ffmpeg-llm@rendi-official
+```
+
+VS Code picks up plugins installed by the Copilot CLI when the `chat.plugins.enabled` setting is on. You can also run **Chat: Install Plugin from Source** in VS Code and enter `https://github.com/rendi-api/ffmpeg-llm`.
+
+### Grok Build (formerly Cursor)
+
+In the Agents Window, open **Customize**, choose **From GitHub Repository**, and enter `https://github.com/rendi-api/ffmpeg-llm`.
+
+### Other agents
+
+Any agent that reads [Agent Skills](https://agentskills.io) can use the skill on its own:
+
+```
+npx skills add rendi-api/ffmpeg-llm
+```
+
+Or copy `skills/ffmpeg-command/` into your agent's skills folder, such as `~/.agents/skills/`.
 
 ## Quick start
 
