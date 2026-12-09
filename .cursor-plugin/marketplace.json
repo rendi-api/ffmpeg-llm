@@ -1,0 +1,17 @@
+{
+  "name": "rendi-official",
+  "owner": {
+    "name": "Yuval Yakubov",
+    "email": "yuval@rendi.dev"
+  },
+  "metadata": {
+    "description": "An FFmpeg plugin for AI coding agents. Describe what you want, get the command."
+  },
+  "plugins": [
+    {
+      "name": "ffmpeg-llm",
+      "source": "./",
+      "description": "Generate accurate, efficient FFmpeg commands from natural-language descriptions."
+    }
+  ]
+}
