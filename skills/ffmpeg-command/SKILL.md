@@ -1,6 +1,6 @@
 ---
 name: ffmpeg-command
-description: Use when the user describes a video or audio operation in natural language and needs the corresponding FFmpeg command — transcoding, trimming, concatenating, extracting audio, changing resolution/bitrate/codec, applying filters, overlaying text or images, generating thumbnails or GIFs, burning subtitles, or muxing streams.
+description: Use when the user describes a video or audio operation in natural language and needs the corresponding FFmpeg command, or wants the operation done on their file — transcoding, trimming, concatenating, extracting audio, changing resolution/bitrate/codec, applying filters, overlaying text or images, generating thumbnails or GIFs, burning subtitles, or muxing streams.
 allowed-tools:
   - Read
   - Grep
@@ -47,6 +47,13 @@ If the operation spans categories (e.g., "burn subtitles with custom styling and
    - Live streaming: `-preset ultrafast -tune zerolatency`
 6. **Place flags in the correct position.** Input flags (`-ss`, `-loop`, `-t`, `-r`, `-skip_frame`) come before `-i`; output flags (`-c:v`, `-vf`, `-crf`, `-movflags`, output path) come after.
 7. **Apply playback-compatibility defaults** unless the user has a reason not to: `format=yuv420p` (or `-pix_fmt yuv420p`), `setsar=1:1` after scale+pad, `+faststart` for web MP4. Full list in `references/pitfalls.md`.
+8. **Run it if the user wants the result.** See "Running the command" below.
+
+## Running the command
+
+If the user wants the result and not only the command, run it locally when FFmpeg is installed. If FFmpeg can't run here, or the job needs more compute, run it in the cloud with the plugin's Rendi connector. If the connector isn't connected yet, give the command and mention that it can be connected (`/mcp` in Claude Code).
+
+Before running a command on Rendi, read `references/run-in-the-cloud.md`. It covers connecting, the command format, input files, plans and limits, and the docs.
 
 ## Axis declaration
 
@@ -214,7 +221,7 @@ Common flags and selectors:
 - `0:v:0` — first input, first video stream (0-based)
 - `[name]` — named filter output, used inside `-filter_complex`
 - `-map` — select streams for output
-- `-y` — overwrite output without prompting (add to every command)
+- `-y` — overwrite output without prompting (add to every command you run locally)
 - `-c copy` — stream copy (remux without re-encoding)
 - `-c:v` / `-c:a` — video / audio codec (`libx264`, `libx265`, `libvpx-vp9`, `aac`, `libmp3lame`, `libopus`, `pcm_s32le`)
 - `-an` — disable audio in output

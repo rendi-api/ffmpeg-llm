@@ -5,8 +5,8 @@
     "email": "yuval@rendi.dev"
   },
   "metadata": {
-    "description": "An FFmpeg plugin for Claude Code. Describe what you want, get the command.",
-    "version": "0.1.0"
+    "description": "The FFmpeg engine for Claude. Describe what you want, get the result.",
+    "version": "0.2.0"
   },
   "plugins": [
     {
