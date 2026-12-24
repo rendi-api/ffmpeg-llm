@@ -57,7 +57,7 @@ Rendi reads inputs from URLs: any public direct link, a Google Drive or Dropbox 
 ## Plans and limits
 
 - Commands run in the account's Main environment, under its plan's limits.
-- A new account is on the Sample plan, which only runs commands on Rendi's sample files (`https://storage.rendi.dev/sample/...`). The first command on the user's own file returns a link to activate the free plan, which needs a $5 card check that is refunded. Give the user the link, and run the command again once they've activated.
+- A new account is on the Sample plan, which only runs commands on Rendi's sample files (`https://storage.rendi.dev/sample/...`). The first command on the user's own file returns a link to activate the free plan, which asks for a credit card only to verify the user. The card isn't charged. Give the user the link, and run the command again once they've activated.
 - On the free plan each command can run for up to 60 seconds. If a command hits the limit, make the job smaller (shorter input, faster preset, lower resolution) or pass on the upgrade link the tool returns.
 - If a command fails, read `error_message`, fix the command and run it again. If a rate limit is hit, wait the number of seconds the error gives.
 
