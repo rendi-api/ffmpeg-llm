@@ -4,7 +4,7 @@
 
 ## Connecting
 
-- In Claude Code: run `/mcp`, choose `plugin:ffmpeg-llm:rendi`, and sign in in the browser. In the Claude apps, connect it from the plugin's page.
+- In Claude Code: run `/mcp`, choose `plugin:ffmpeg-llm:rendi-api`, and sign in in the browser. In the Claude apps, connect it from the plugin's page.
 - Sign-in uses the user's Rendi account. There's no API key to copy.
 - Once connected, the tools below are available. The connector also sends its own short instructions.
 

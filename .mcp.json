@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "rendi": {
+    "rendi-api": {
       "type": "http",
       "url": "https://mcp.rendi.dev/mcp"
     }

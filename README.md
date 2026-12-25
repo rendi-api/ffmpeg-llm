@@ -56,7 +56,7 @@ Two-dozen FFmpeg pitfalls are baked into the skills. A few:
 
 ## Run it in the cloud (optional)
 
-No FFmpeg on your machine, or the job needs more compute? The plugin includes a connector to [Rendi](https://rendi.dev), which runs FFmpeg in the cloud. In Claude Code, run `/mcp`, choose `plugin:ffmpeg-llm:rendi`, and sign in with your Rendi account; no API key is needed. Claude can then run commands there and give you links to the output files.
+No FFmpeg on your machine, or the job needs more compute? The plugin includes a connector to [Rendi](https://rendi.dev), which runs FFmpeg in the cloud. In Claude Code, run `/mcp`, choose `plugin:ffmpeg-llm:rendi-api`, and sign in with your Rendi account; no API key is needed. Claude can then run commands there and give you links to the output files.
 
 Give Claude your input file as a link, such as a Google Drive or Dropbox share link. New Rendi accounts start on a Sample plan that only works on Rendi's sample files. The first time you use your own file, Claude gives you a link to activate the free plan, which asks for a credit card only to verify you. The card isn't charged. More in [Rendi's docs](https://www.rendi.dev/docs/ffmpeg-for-ai-agents/claude-code).
 
