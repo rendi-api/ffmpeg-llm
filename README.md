@@ -13,7 +13,7 @@ A specialized ffmpeg plugin for when a general-purpose LLM isn't accurate enough
 Inside Claude Code:
 
 ```
-/plugin marketplace add rendi-api/ffmpeg-llm
+/plugin marketplace add rendi-api/ffmpeg-plugin
 /plugin install ffmpeg-llm@rendi-official
 ```
 
