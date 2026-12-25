@@ -1,7 +1,8 @@
 {
   "name": "ffmpeg-llm",
   "version": "0.2.0",
-  "description": "The FFmpeg engine for Claude. Describe a video or audio edit in plain words, and Claude writes an accurate FFmpeg command and runs it, on your machine or in the cloud.",
+  "displayName": "ffmpeg-plugin",
+  "description": "The FFmpeg plugin for Claude. Describe a video or audio edit in plain words, and Claude writes an accurate FFmpeg command and runs it, on your machine or in the cloud.",
   "author": {
     "name": "Yuval Yakubov",
     "email": "yuval@rendi.dev"
