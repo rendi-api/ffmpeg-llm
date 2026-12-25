@@ -1,6 +1,6 @@
 # Running FFmpeg in the cloud with Rendi
 
-[Rendi](https://rendi.dev) runs FFmpeg commands in the cloud and returns the outputs as file URLs. This plugin includes Rendi's connector, an MCP server named `rendi` at `https://mcp.rendi.dev/mcp`. Use it when FFmpeg can't run where you are, or when a job needs more compute than the local machine has.
+[Rendi](https://rendi.dev) runs FFmpeg commands in the cloud and returns the outputs as file URLs. This plugin includes Rendi's connector, an MCP server named `rendi-api` at `https://mcp.rendi.dev/mcp`. Use it when FFmpeg can't run where you are, or when a job needs more compute than the local machine has.
 
 ## Connecting
 
