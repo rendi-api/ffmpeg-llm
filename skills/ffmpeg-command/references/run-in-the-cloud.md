@@ -20,6 +20,8 @@
 | `list_files`, `get_file` | Stored files. `get_file` also gives duration, resolution and codec, so it can stand in for `ffprobe`. |
 | `store_file_from_url` | Copies a file from a link into Rendi storage. |
 | `start_file_upload`, `complete_file_upload`, `abort_file_upload` | Upload a local file in parts. |
+| `delete_files` | Permanently deletes stored files by `file_id`. Only when the user asks. |
+| `delete_command_files` | Permanently deletes every output of one command. The only way to delete a streaming playlist. Only when the user asks. |
 
 ## Command format
 
