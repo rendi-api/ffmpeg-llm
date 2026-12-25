@@ -7,12 +7,12 @@
     "name": "Yuval Yakubov",
     "email": "yuval@rendi.dev"
   },
-  "homepage": "https://github.com/rendi-api/ffmpeg-llm",
-  "repository": "https://github.com/rendi-api/ffmpeg-llm",
+  "homepage": "https://github.com/rendi-api/ffmpeg-plugin",
+  "repository": "https://github.com/rendi-api/ffmpeg-plugin",
   "license": "MIT",
   "keywords": ["ffmpeg", "video", "audio", "transcoding", "media", "cloud"],
   "documentationUrl": "https://www.rendi.dev/docs/ffmpeg-for-ai-agents/claude-code",
-  "supportUrl": "https://github.com/rendi-api/ffmpeg-llm/issues",
+  "supportUrl": "https://github.com/rendi-api/ffmpeg-plugin/issues",
   "privacyPolicyUrl": "https://www.rendi.dev/privacy-policy",
   "termsOfServiceUrl": "https://www.rendi.dev/terms-and-conditions"
 }

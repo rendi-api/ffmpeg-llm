@@ -1,4 +1,4 @@
-# ffmpeg-llm
+# ffmpeg-plugin
 
 The FFmpeg engine for Claude. Describe what you want done to a video or audio file, and Claude writes the command and runs it.
 
@@ -7,7 +7,6 @@ A specialized ffmpeg plugin for when a general-purpose LLM isn't accurate enough
 - Files QuickTime can open
 - Frame-accurate cuts at the timestamp you asked for
 - HLS and DASH streams ready for the web
-
 
 ## Install
 
@@ -24,11 +23,11 @@ The first command registers this repo as a plugin marketplace; the second instal
 
 With the plugin loaded, describe what you want in plain English:
 
-> *"burn the subtitles from sample.srt using Poppins 24pt"*
+> _"burn the subtitles from sample.srt using Poppins 24pt"_
 
-> *"high-quality GIF from clip.mp4, max 640px wide"*
+> _"high-quality GIF from clip.mp4, max 640px wide"_
 
-> *"package input.mp4 as HLS VOD for a CDN"*
+> _"package input.mp4 as HLS VOD for a CDN"_
 
 Or use the slash command:
 
